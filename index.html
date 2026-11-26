@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Royal Taste Restaurant | Fine Dining &amp; Signature Flavours</title>
+  <meta name="description" content="Royal Taste Restaurant (demo website) – a premium dining experience with signature dishes, warm hospitality and an elegant ambience. Reserve your table today.">
+  <meta name="theme-color" content="#0d0b09">
+  <link rel="canonical" href="https://www.example.com/">
+
+  <!-- Open Graph (replace URL and image with real ones) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Royal Taste Restaurant">
+  <meta property="og:description" content="Premium dining, signature dishes and warm hospitality.">
+  <meta property="og:image" content="https://www.example.com/images/hero.jpg">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Structured data: replace every placeholder value with real business details -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Royal Taste Restaurant",
+    "image": "https://www.example.com/images/hero.jpg",
+    "url": "https://www.example.com/",
+    "telephone": "+910000000000",
+    "servesCuisine": ["Indian", "Mughlai", "Continental"],
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "123 Sample Street",
+      "addressLocality": "Your City",
+      "addressCountry": "IN"
+    },
+    "openingHours": ["Mo-Su 12:00-23:00"]
+  }
+  </script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="#home" class="logo" aria-label="Royal Taste Restaurant – home">
+        <span class="logo-mark" aria-hidden="true">RT</span>
+        <span class="logo-text">Royal Taste</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#menu" class="nav-link">Menu</a></li>
+          <li><a href="#popular" class="nav-link">Popular</a></li>
+          <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+          <li><a href="#visit" class="nav-link">Visit</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="#" class="btn btn-gold nav-cta" data-whatsapp>Book a Table</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="hero-bg">
+        <img src="images/hero.jpg" alt="Elegantly plated signature dish at Royal Taste Restaurant" width="1920" height="1080" fetchpriority="high">
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="eyebrow reveal">Fine Dining Experience</p>
+        <h1 class="reveal">Where every meal is <em>a royal affair</em></h1>
+        <p class="hero-sub reveal">Handcrafted dishes, rich spices and warm hospitality, served in an elegant setting made for memorable evenings.</p>
+        <div class="hero-actions reveal">
+          <a href="#menu" class="btn btn-gold">Explore Menu</a>
+          <a href="#" class="btn btn-outline" data-whatsapp>Reserve on WhatsApp</a>
+        </div>
+      </div>
+      <a href="#intro" class="scroll-hint" aria-label="Scroll down"><span></span></a>
+    </section>
+
+    <!-- ============ INTRODUCTION ============ -->
+    <section class="section intro" id="intro">
+      <div class="container intro-grid">
+        <div class="reveal">
+          <p class="eyebrow">Welcome</p>
+          <h2 class="section-title">A table set for <em>every occasion</em></h2>
+        </div>
+        <div class="reveal">
+          <p class="lead">Royal Taste is a place to slow down and enjoy food made with care. From family dinners to celebrations, our kitchen focuses on balanced flavours, fresh ingredients and generous plates.</p>
+          <ul class="feature-list">
+            <li><strong>Signature recipes</strong><span>Slow-cooked gravies and freshly ground spices.</span></li>
+            <li><strong>Warm ambience</strong><span>Soft lighting and comfortable seating for groups of all sizes.</span></li>
+            <li><strong>Attentive service</strong><span>A friendly team that makes you feel at home.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MENU ============ -->
+    <section class="section menu" id="menu">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Our Menu</p>
+          <h2 class="section-title">Dishes worth <em>savouring</em></h2>
+          <p class="section-note">Sample menu and prices – replace with your real items.</p>
+        </div>
+
+        <div class="menu-tabs reveal" role="tablist" aria-label="Menu categories">
+          <button class="tab active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="tab" data-filter="starters" role="tab" aria-selected="false">Starters</button>
+          <button class="tab" data-filter="mains" role="tab" aria-selected="false">Main Course</button>
+          <button class="tab" data-filter="desserts" role="tab" aria-selected="false">Desserts</button>
+          <button class="tab" data-filter="drinks" role="tab" aria-selected="false">Drinks</button>
+        </div>
+
+        <div class="menu-grid" id="menuGrid">
+
+          <article class="dish-card reveal" data-category="starters">
+            <div class="dish-img"><img src="images/dish-starter-1.jpg" alt="Crispy paneer tikka starter" width="600" height="450" loading="lazy"></div>
+            <div class="dish-body">
+              <div class="dish-top"><h3>Paneer Tikka</h3><span class="price">₹ 290</span></div>
+              <p>Char-grilled cottage cheese marinated in yogurt and warm spices.</p>
+            </div>
+          </article>
+
+          <article class="dish-card reveal" data-category="starters">
+            <div class="dish-img"><img src="images/dish-starter-2.jpg" alt="Golden crispy chicken starter" width="600" height="450" loading="lazy"></div>
+            <div class="dish-body">
+              <div class="dish-top"><h3>Crispy Chicken Bites</h3><span class="price">₹ 320</span></div>
+              <p>Golden fried chicken tossed in a house-made seasoning.</p>
+            </div>
+          </article>
+
+          <article class="dish-card reveal" data-category="mains">
+            <div class="dish-img"><img src="images/dish-main-1.jpg" alt="Creamy butter chicken in a copper bowl" width="600" height="450" loading="lazy"></div>
+            <div class="dish-body">
+              <div class="dish-top"><h3>Royal Butter Chicken</h3><span class="price">₹ 420</span></div>
+              <p>Tender chicken in a velvety tomato and butter gravy.</p>
+            </div>
+          </article>
+
+          <article class="dish-card reveal" data-category="mains">
+            <div class="dish-img"><img src="images/dish-main-2.jpg" alt="Fragrant layered biryani" width="600" height="450" loading="lazy"></div>
+            <div class="dish-body">
+              <div class="dish-top"><h3>Dum Biryani</h3><span class="price">₹ 380</span></div>
+              <p>Fragrant basmati rice slow-cooked with aromatic spices.</p>
+            </div>
+          </article>
+
+          <article class="dish-card reveal" data-category="mains">
+            <div class="dish-img"><img src="images/dish-main-3.jpg" alt="Rich dal makhani with cream" width="600" height="450" loading="lazy"></div>
+            <div class="dish-body">
+              <div class="dish-top"><h3>Dal Makhani</h3><span class="price">₹ 280</span></div>
+              <p>Black lentils simmered overnight, finished with cream and butter.</p>
+            </div>
+          </article>
+
+          <article class="dish-card reveal" data-category="desserts">
+            <div class="dish-img"><img src="images/dish-dessert-1.jpg" alt="Warm gulab jamun dessert" width="600" height="450" loading="lazy"></div>
+            <div class="dish-body">
+              <div class="dish-top"><h3>Gulab Jamun</h3><span class="price">₹ 160</span></div>
+              <p>Soft milk dumplings soaked in saffron-scented syrup.</p>
+            </div>
+          </article>
+
+          <article class="dish-card reveal" data-category="desserts">
+            <div class="dish-img"><img src="images/dish-dessert-2.jpg" alt="Chocolate dessert with gold accents" width="600" height="450" loading="lazy"></div>
+            <div class="dish-body">
+              <div class="dish-top"><h3>Chocolate Delight</h3><span class="price">₹ 220</span></div>
+              <p>Rich dark chocolate dessert served with vanilla cream.</p>
+            </div>
+          </article>
+
+          <article class="dish-card reveal" data-category="drinks">
+            <div class="dish-img"><img src="images/dish-drink-1.jpg" alt="Refreshing mango lassi" width="600" height="450" loading="lazy"></div>
+            <div class="dish-body">
+              <div class="dish-top"><h3>Mango Lassi</h3><span class="price">₹ 140</span></div>
+              <p>Chilled yogurt drink blended with ripe mango.</p>
+            </div>
+          </article>
+
+          <article class="dish-card reveal" data-category="drinks">
+            <div class="dish-img"><img src="images/dish-drink-2.jpg" alt="Masala chai in a glass cup" width="600" height="450" loading="lazy"></div>
+            <div class="dish-body">
+              <div class="dish-top"><h3>Masala Chai</h3><span class="price">₹ 80</span></div>
+              <p>Freshly brewed tea with ginger, cardamom and spice.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ POPULAR DISHES ============ -->
+    <section class="section popular" id="popular">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Chef's Selection</p>
+          <h2 class="section-title">Guest <em>favourites</em></h2>
+        </div>
+
+        <div class="popular-grid">
+          <article class="popular-card reveal">
+            <img src="images/popular-1png" alt="Royal Butter Chicken" width="800" height="1000" loading="lazy">
+            <div class="popular-info">
+              <span class="badge">Signature</span>
+              <h3>Royal Butter Chicken</h3>
+              <p>Our most-ordered main, rich and gently spiced.</p>
+            </div>
+          </article>
+          <article class="popular-card reveal">
+            <img src="images/popular-2.png" alt="Dum Biryani" width="800" height="1000" loading="lazy">
+            <div class="popular-info">
+              <span class="badge">Chef's Pick</span>
+              <h3>Dum Biryani</h3>
+              <p>Layered, aromatic and slow-cooked to perfection.</p>
+            </div>
+          </article>
+          <article class="popular-card reveal">
+            <img src="images/popular-3.jpg" alt="Paneer Tikka" width="800" height="1000" loading="lazy">
+            <div class="popular-info">
+              <span class="badge">Starter</span>
+              <h3>Paneer Tikka</h3>
+              <p>Smoky, tender and ideal for sharing.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div class="about-media reveal">
+          <img src="images/about.jpg" alt="Chef preparing food in the Royal Taste kitchen" width="800" height="1000" loading="lazy">
+          <div class="about-frame" aria-hidden="true"></div>
+        </div>
+        <div class="reveal">
+          <p class="eyebrow">About Us</p>
+          <h2 class="section-title">Cooking with <em>passion &amp; care</em></h2>
+          <p class="lead">Royal Taste was imagined as a home for honest, flavourful cooking. Our team believes great food starts with good ingredients, patient technique and genuine hospitality.</p>
+          <p>Every dish is prepared to order, with spice blends balanced for depth rather than heat. Whether you are joining us for a quiet dinner or a lively celebration, we want you to leave satisfied and eager to return.</p>
+          <p class="demo-note">Demo text – replace with your restaurant's real story.</p>
+          <div class="values">
+            <div><span class="value-num">01</span><h4>Fresh Ingredients</h4></div>
+            <div><span class="value-num">02</span><h4>Authentic Recipes</h4></div>
+            <div><span class="value-num">03</span><h4>Warm Service</h4></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TESTIMONIALS ============ -->
+    <section class="section testimonials" id="testimonials">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Testimonials</p>
+          <h2 class="section-title">What guests <em>might say</em></h2>
+          <p class="section-note demo-flag">Demo content only – these are sample placeholders, not real customer reviews.</p>
+        </div>
+
+        <div class="testi-grid">
+          <figure class="testi-card reveal">
+            <span class="demo-tag">Demo</span>
+            <blockquote>“Sample testimonial text goes here. Replace this with a genuine review from a real guest, with their permission.”</blockquote>
+            <figcaption><span class="avatar">A</span><span>Sample Guest One</span></figcaption>
+          </figure>
+          <figure class="testi-card reveal">
+            <span class="demo-tag">Demo</span>
+            <blockquote>“Placeholder review about the food, service and atmosphere. Swap in real feedback when you have it.”</blockquote>
+            <figcaption><span class="avatar">B</span><span>Sample Guest Two</span></figcaption>
+          </figure>
+          <figure class="testi-card reveal">
+            <span class="demo-tag">Demo</span>
+            <blockquote>“Another demo quote showing how a testimonial will look on the page. Not a real customer statement.”</blockquote>
+            <figcaption><span class="avatar">C</span><span>Sample Guest Three</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LOCATION & HOURS ============ -->
+    <section class="section visit" id="visit">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow">Visit Us</p>
+          <h2 class="section-title">Location &amp; <em>opening hours</em></h2>
+          <p class="section-note">Sample details – replace with your real address and timings.</p>
+        </div>
+
+        <div class="visit-grid">
+          <div class="visit-card reveal">
+            <h3>Find us</h3>
+            <p class="address" id="addressText">123 Sample Street,<br>Your City, State 000000</p>
+            <a href="#" class="btn btn-outline" id="mapsLink" target="_blank" rel="noopener">Get Directions</a>
+          </div>
+
+          <div class="visit-card reveal">
+            <h3>Opening hours</h3>
+            <table class="hours">
+              <tbody>
+                <tr><td>Monday – Thursday</td><td>12:00 PM – 10:30 PM</td></tr>
+                <tr><td>Friday – Saturday</td><td>12:00 PM – 11:30 PM</td></tr>
+                <tr><td>Sunday</td><td>12:00 PM – 10:30 PM</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="visit-card map-card reveal" aria-label="Map placeholder">
+            <div class="map-placeholder">
+              <span>Map placeholder</span>
+              <small>Paste a Google Maps embed here (see README notes in script.js)</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <p class="eyebrow">Contact</p>
+          <h2 class="section-title">Reserve your <em>table</em></h2>
+          <p class="lead">Tell us when you would like to visit and we will confirm on WhatsApp.</p>
+          <div class="contact-actions">
+            <a href="#" class="btn btn-whatsapp" data-whatsapp>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 .1 5.3.1 11.9c0 2.1.6 4.2 1.6 6L0 24l6.3-1.7a11.9 11.9 0 0 0 5.7 1.5c6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.4-8.4ZM12 21.8a9.9 9.9 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4a9.9 9.9 0 1 1 8.3 4.6Zm5.4-7.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.1-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.1c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.700 3.700 0 0 0-1.1 2.700 6.400 6.400 0 0 0 1.400 3.400 14.600 14.600 0 0 0 5.600 4.900c2.100.9 2.900 1 3.900.8a3.300 3.300 0 0 0 2.200-1.500 2.700 2.700 0 0 0 .2-1.500c-.1-.1-.3-.2-.6-.3Z"/></svg>
+              Chat on WhatsApp
+            </a>
+            <a href="#" class="btn btn-outline" id="callLink">Call Us</a>
+          </div>
+          <ul class="contact-list">
+            <li><span>Phone</span><a href="#" id="phoneText">+91 00000 00000</a></li>
+            <li><span>Email</span><a href="#" id="emailText">hello@example.com</a></li>
+          </ul>
+        </div>
+
+        <form class="contact-form reveal" id="reserveForm" novalidate>
+          <h3>Quick reservation</h3>
+          <label>Your name
+            <input type="text" name="name" placeholder="Full name" required autocomplete="name">
+          </label>
+          <div class="form-row">
+            <label>Date
+              <input type="date" name="date" required>
+            </label>
+            <label>Time
+              <input type="time" name="time" required>
+            </label>
+          </div>
+          <label>Guests
+            <select name="guests">
+              <option>1–2 guests</option>
+              <option selected>3–4 guests</option>
+              <option>5–8 guests</option>
+              <option>9+ guests</option>
+            </select>
+          </label>
+          <label>Notes (optional)
+            <textarea name="notes" rows="3" placeholder="Occasion, dietary needs..."></textarea>
+          </label>
+          <button type="submit" class="btn btn-gold btn-block">Send via WhatsApp</button>
+          <p class="form-msg" id="formMsg" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="logo">
+          <span class="logo-mark" aria-hidden="true">RT</span>
+          <span class="logo-text">Royal Taste</span>
+        </a>
+        <p class="footer-about">A fictional restaurant website created as a design demonstration.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#popular">Popular</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Visit</h4>
+        <ul>
+          <li><a href="#visit">Location</a></li>
+          <li><a href="#visit">Opening hours</a></li>
+          <li><a href="#contact">Reservations</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="#" data-whatsapp>WhatsApp</a></li>
+          <li><a href="#" id="footerCall">Phone</a></li>
+          <li><a href="#" id="footerMail">Email</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year">2026</span> Royal Taste Restaurant. Demo website.</p>
+      <a href="#home" class="to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp button -->
+  <a href="#" class="float-wa" data-whatsapp aria-label="Chat on WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12 0C5.4 0 .1 5.3.1 11.9c0 2.1.6 4.2 1.6 6L0 24l6.3-1.7a11.9 11.9 0 0 0 5.7 1.5c6.6 0 11.9-5.3 11.9-11.9 0-3.2-1.2-6.2-3.4-8.4ZM12 21.8a9.9 9.9 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4a9.9 9.9 0 1 1 8.3 4.6Zm5.4-7.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-.9 1.1-.3.2-.6.1a8 8 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.1c-.2-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.700 3.700 0 0 0-1.1 2.700 6.400 6.400 0 0 0 1.400 3.400 14.600 14.600 0 0 0 5.600 4.900c2.100.9 2.900 1 3.900.8a3.300 3.300 0 0 0 2.200-1.500 2.700 2.700 0 0 0 .2-1.500c-.1-.1-.3-.2-.6-.3Z"/></svg>
+  </a>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
